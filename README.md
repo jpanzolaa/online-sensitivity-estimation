@@ -45,6 +45,7 @@ Part of the last benefit needs no estimation: a fixed PID tuned with a maximum s
 | `src/step_timing.py` | Computing time per control step |
 | `results/` | Tuned parameters and results (JSON), and the LaTeX tables |
 | `figures/` | Figures; the paper uses `comparativa_cstr_mimo`, `gain_sweep` and `comparativa_adaptativa_caja_negra` |
+| `video/` | Supplementary video (3 min 55 s, no audio) and the script that builds it |
 
 `results/tables/stability.tex` was assembled by hand from `results/stability_*.json`. The other tables in that folder are written by the scripts. The table on errors in the reactor model has no `.tex` file here: its data are in `results/cstr_mismatch.json`.
 
@@ -75,6 +76,15 @@ python src/step_timing.py                # depends on the computer
 ```
 
 The full computation was repeated from an empty set of results on the same computer (Windows 11, versions in `requirements.txt`), except for the timing. It gave the same tuned parameters, tables and figures; the stored numbers matched exactly or up to rounding (relative differences below 1e-12). Other platforms or library versions may give small differences.
+
+## Video
+
+`video/supplementary_video.mp4` shows six side-by-side comparisons. The curves are simulated again with the stored parameters, and the script checks that they give the stored errors. The tunings and scenarios shown are those nearest to the medians. It needs `ffmpeg`:
+
+```
+python video/make_video.py OUT cards    # also c1, c2, c3, c4, c5, c6
+python video/make_video.py OUT join
+```
 
 ## Use of generative AI
 
