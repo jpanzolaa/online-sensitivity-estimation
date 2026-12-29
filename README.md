@@ -1,6 +1,6 @@
 # online-sensitivity-estimation
 
-<!-- DOI badge: add after the first Zenodo release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25735281.svg)](https://doi.org/10.5281/zenodo.25735281)
 
 Code and data for the study *When and How to Use Online Sensitivity Estimation in Newton-Raphson and PID Control: A Comparative Simulation Study* (John Petearson Anzola Anzola, Fundación Universitaria Los Libertadores).
 
