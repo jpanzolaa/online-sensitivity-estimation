@@ -1,0 +1,20 @@
+{
+ "s1||error": 50,
+ "s1||balanced": 50,
+ "s2|0.4|error": 0,
+ "s2|2.7|error": 36,
+ "s2|0.4|balanced": 50,
+ "s2|2.7|balanced": 50,
+ "drift|before|error": 50,
+ "drift|after|error": 0,
+ "drift|before|balanced": 2,
+ "drift|after|balanced": 0,
+ "drift_blind|before|error": 13,
+ "drift_blind|after|error": 0,
+ "drift_blind|before|balanced": 50,
+ "drift_blind|after|balanced": 0,
+ "thermal|before|error": 0,
+ "thermal|after|error": 0,
+ "thermal|before|balanced": 50,
+ "thermal|after|balanced": 50
+}

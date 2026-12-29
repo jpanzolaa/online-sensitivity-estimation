@@ -1,0 +1,16 @@
+\multicolumn{7}{@{}l}{\emph{Fixed}} \\
+PID & \textbf{7.19} & 112.1 & 720.2 & \textbf{10.23} & 141.9 & 287.2 \\
+PID, $M_s \le 2.0$ & 7.54 & 114.0 & 673.3 & \textbf{10.23} & 140.1 & 264.6 \\
+PID, $M_s \le 1.4$ & 10.44 & 29.67 & 105.9 & 12.10 & 25.88 & 33.60 \\
+NR-PD, fixed gain & 12.19 & 95.98 & 129.9 & 12.46 & 93.73 & 107.9 \\
+IMC-PID, fixed model & 9.41 & 32.29 & 141.9 & 12.00 & 54.29 & 73.69 \\
+NR flow, nominal model & 9.80 & 36.03 & 151.0 & 13.33 & 36.45 & 71.44 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{With online estimation or adaptation}} \\
+MRAC-MIT & 14.25 & 36.09 & 29.91 & 14.41 & 29.98 & 9.20 \\
+NR-PD (ARX-RLS) & 11.99 & 29.42 & \textbf{6.38} & 12.47 & 30.25 & \textbf{6.27} \\
+Self-tuning PID & 9.53 & 17.78 & 45.95 & 12.06 & 21.52 & 12.07 \\
+NR flow, ARX-RLS model & 10.22 & \textbf{15.70} & 47.79 & 11.99 & \textbf{18.53} & 21.89 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Reference: drift included in the tuning scenarios}} \\
+PID & 12.23 & 14.09 & 21.96 & 12.33 & 14.45 & 19.81 \\

@@ -1,0 +1,40 @@
+SISO linear & PID & $K_p=0.696,\; K_i=0.504,\; K_d=0.245,\; T_f=0.572$ \\
+ & NR-PD & $\alpha=0.127,\; K_d^{\text{nr}}=13.4,\; \epsilon=2,\; \lambda=0.981,\; \beta=0.768,\; \beta_e=0.398,\; d_e=3$ \\
+ & NR-PD, fixed gain & $\alpha=0.042,\; K_d^{\text{nr}}=13.1,\; \beta_e=0.337$ \\
+\midrule
+SISO nonlinear & PID & $K_p=0.523,\; K_i=0.531,\; K_d=0.00554,\; T_f=3.51$ \\
+ & NR-PD & $\alpha=0.104,\; K_d^{\text{nr}}=9.36,\; \epsilon=0.358,\; \lambda=0.92,\; \beta=0.769,\; \beta_e=0.531,\; d_e=10$ \\
+ & NR-PD, fixed gain & $\alpha=0.0607,\; K_d^{\text{nr}}=9.57,\; \beta_e=0.522$ \\
+\midrule
+MIMO CSTR & PID ($F$--$C_A$, $T_c$--$T$) & $K_{p1}=490,\; K_{p2}=2.6,\; K_{i1}=1.23\times10^{3},\; K_{i2}=19.2,\; K_{d1}=2.69,\; K_{d2}=0.0447,\; T_f=0.406$ \\
+ & PID ($F$--$T$, $T_c$--$C_A$) & $K_{p1}=6.97,\; K_{p2}=95.8,\; K_{i1}=15.4,\; K_{i2}=90.9,\; K_{d1}=3.6,\; K_{d2}=1.11,\; T_f=0.505$ \\
+ & PID, matched ($F$--$C_A$, $T_c$--$T$) & $K_{p1}=941,\; K_{p2}=5.19,\; K_{i1}=1.02\times10^{3},\; K_{i2}=6.01,\; K_{d1}=1.45,\; K_{d2}=0.0337,\; T_f=0.568,\; \beta_e=0.772$ \\
+ & PID, matched ($F$--$T$, $T_c$--$C_A$) & $K_{p1}=13.3,\; K_{p2}=83.5,\; K_{i1}=22.4,\; K_{i2}=95.6,\; K_{d1}=1.41,\; K_{d2}=4.17,\; T_f=0.483,\; \beta_e=0.329$ \\
+ & MFAC, CFDL & $\rho_u=0.000675,\; \lambda_u=0.01,\; \eta=0.435,\; \mu=0.0569$ \\
+ & MFAC, FFDL & $\rho_u=0.05,\; \lambda_u=0.000876,\; \eta=0.00885,\; \mu=4.93,\; \rho_1=0.167$ \\
+ & MFAC, FFDL, fixed model & $\rho_u=0.0565,\; \lambda_u=0.00108,\; \rho_1=0.197$ \\
+ & Linearized MPC & $r_u=0.000897,\; a_p=0.942,\; q_2=1.83$ \\
+ & NR-PD & $\alpha=0.435,\; K_d^{\text{nr}}=20.1,\; \epsilon=0.967,\; \lambda=0.997,\; \beta=0.899,\; \beta_e=0.755,\; w_1=1.77,\; w_2=7.39$ \\
+ & NR-PD, fixed $J_0$ & $\alpha=0.443,\; K_d^{\text{nr}}=14.4,\; \epsilon=0.494,\; \beta_e=0.667,\; w_1=1.22,\; w_2=6.09$ \\
+\midrule
+Drift, anticipated & PID & $K_p=0.521,\; K_i=0.546,\; K_d=0.187,\; T_f=0.1$ \\
+ & MRAC-MIT & $\tau_m=19.2,\; \gamma_{\text{mit}}=0.00473,\; K_i=0.161$ \\
+ & NR-PD (ARX-RLS) & $\alpha=0.0728,\; K_d^{\text{nr}}=11.3,\; \epsilon=0.0501,\; \lambda=0.997,\; \beta=0.879,\; \beta_e=0.194,\; d_e=7$ \\
+ & NR-PD, fixed gain & $\alpha=0.0275,\; K_d^{\text{nr}}=8.76,\; \beta_e=0$ \\
+ & IMC-PID, fixed model & $\lambda_c=1.32,\; \theta_a=1.27,\; \tau_0=0.543,\; \beta_e=0.307$ \\
+ & Self-tuning PID & $\lambda_c=1.91,\; \theta_a=1.35,\; \lambda=0.997,\; \beta=0.528,\; \beta_e=0.422,\; d_e=9$ \\
+ & NR flow, nominal model & $\alpha=0.0387,\; N=12,\; \beta_e=0.416$ \\
+ & NR flow, ARX-RLS model & $\alpha=0.187,\; N=25,\; \beta_e=0.077,\; \lambda=0.999,\; \beta=0.95,\; d_e=9$ \\
+\midrule
+Drift, not anticipated & PID & $K_p=0.723,\; K_i=0.673,\; K_d=0.311,\; T_f=0.682$ \\
+ & MRAC-MIT & $\tau_m=1.73,\; \gamma_{\text{mit}}=0.0119,\; K_i=0.0606$ \\
+ & NR-PD (ARX-RLS) & $\alpha=0.0452,\; K_d^{\text{nr}}=11.1,\; \epsilon=0.135,\; \lambda=0.972,\; \beta=0.644,\; \beta_e=0.179,\; d_e=1$ \\
+ & NR-PD, fixed gain & $\alpha=0.0537,\; K_d^{\text{nr}}=11.8,\; \beta_e=0.352$ \\
+ & IMC-PID, fixed model & $\lambda_c=1.73,\; \theta_a=0.11,\; \tau_0=1.09,\; \beta_e=0.397$ \\
+ & Self-tuning PID & $\lambda_c=0.923,\; \theta_a=2,\; \lambda=0.999,\; \beta=0.805,\; \beta_e=0.75,\; d_e=10$ \\
+ & NR flow, nominal model & $\alpha=0.111,\; N=22,\; \beta_e=0.79$ \\
+ & NR flow, ARX-RLS model & $\alpha=0.208,\; N=22,\; \beta_e=0.539,\; \lambda=0.994,\; \beta=0.89,\; d_e=10$ \\
+\midrule
+Quantized thermal & PID & $K_p=2.15,\; K_i=0.249,\; K_d=0.0627,\; T_f=3.5$ \\
+ & NR-PD (ARX-RLS) & $\alpha=0.0462,\; K_d^{\text{nr}}=39.9,\; \epsilon=0.000286,\; \lambda=0.936,\; \beta=0.659,\; \beta_e=0.762,\; d_e=10$ \\
+ & NR-PD, fixed gain & $\alpha=0.082,\; K_d^{\text{nr}}=40,\; \beta_e=0.7$ \\

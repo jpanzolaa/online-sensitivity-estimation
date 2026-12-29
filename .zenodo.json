@@ -1,0 +1,8 @@
+{
+  "title": "online-sensitivity-estimation: fixed and online-estimated sensitivities in Newton-Raphson and PID control",
+  "description": "Code and data for the study 'When and How to Use Online Sensitivity Estimation in Newton-Raphson and PID Control: A Comparative Simulation Study'. Includes the plants, the controllers, the common tuning procedure, the robustness, model-error and ablation studies, the numerical verification of the stability conditions, and all the results.",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": ["Newton-Raphson control", "PID control", "self-tuning control", "recursive least squares", "adaptive control", "controller comparison"],
+  "creators": [{"name": "Anzola Anzola, John Petearson", "orcid": "0000-0001-8503-5410"}]
+}
